@@ -1,6 +1,0 @@
-google-genai
-gradio
-SpeechRecognition
-gTTS
-pydub
-ffmpeg-python
